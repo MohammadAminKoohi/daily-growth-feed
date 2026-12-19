@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Saturday, 19 December 2026 · Daily Growth Feed</title>
-  <meta name="description" content="Live video can talk back, Postgres can grow without more CPUs, and a better career ladder rewards the work you made disappear.">
+  <meta name="description" content="Live video that talks back, Postgres that grows without more CPUs, and a career ladder that rewards the work you made disappear.">
   <meta property="og:title" content="Saturday, 19 December 2026 · Daily Growth Feed">
-  <meta property="og:description" content="Live video can talk back, Postgres can grow without more CPUs, and a better career ladder rewards the work you made disappear.">
+  <meta property="og:description" content="Live video that talks back, Postgres that grows without more CPUs, and a career ladder that rewards the work you made disappear.">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://mohammadaminkoohi.github.io/daily-growth-feed/covers/2026-12-19.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -25,98 +25,246 @@
     
     <section class="hero">
       <div>
-        <div class="kicker">Saturday, 19 December 2026 · Latest issue</div>
-        <h1>Live video can talk back, Postgres can grow without more CPUs, and a better career ladder rewards the work you made disappear.</h1>
+        <div class="kicker">Saturday, 19 December 2026 · Issue 001 · Latest</div>
+        <h1>Live video that talks back, Postgres that grows without more CPUs, and a career ladder that rewards the work you made disappear.</h1>
       </div>
       <aside class="hero-side">
-        <p>The short, high-signal brief for people who build things. Five stories, one long read, and one experiment worth trying.</p>
+        <p>A daily newspaper for engineers who want to grow: security, architecture, AI, SRE, money, and two lessons that compound.</p>
         <div class="hero-stats">
-          <span class="pill">5 stories</span>
-          <span class="pill">1 long read</span>
-          <span class="pill">1 tiny experiment</span>
-          <span class="pill">~4 min</span>
+          <span class="pill">10 stories</span>
+          <span class="pill">5 sections</span>
+          <span class="pill">2 lessons</span>
+          <span class="pill">2/64 learned</span>
         </div>
       </aside>
     </section>
-
-    <div class="section-label">Five things worth your attention</div>
-    <section class="stories">
-      <article class="story featured" data-num="01" style="--accent:#ff5c35">
+    <nav class="section-nav"><a href="#section-security">🛡️ Security &amp; Attacks</a><a href="#section-architecture">🏗️ Architecture &amp; Platforms</a><a href="#section-ai">🤖 AI, Models &amp; Tools</a><a href="#section-engineering">⚙️ SRE, DevOps &amp; Craft</a><a href="#section-money">💸 Money, Markets &amp; Business</a></nav>
+    
+    <section class="topic" id="section-security">
+      <div class="topic-head">
+        <div class="topic-title">
+          <span class="topic-emoji">🛡️</span>
+          <h2>Security &amp; Attacks</h2>
+          <span class="topic-count">2 stories</span>
+        </div>
+        <p class="topic-blurb">New attack paths, defenses that hold, and the trust assumptions worth re-checking.</p>
+      </div>
+      <div class="stories">
+      <article class="story" data-num="01" style="--accent:#ff5c35">
         <div>
           <div class="story-top">
             <span class="num">01</span>
-            <span class="source">OpenAI</span>
+            <span class="source">The Verge</span>
           </div>
-          <h3><a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">OpenAI’s live API can listen, speak, and watch at once</a></h3>
-          <p>OpenAI added live video to its voice API, so a model can keep watching a camera or shared screen while it talks. For a support assistant, test whether it notices a skipped step before it gives the next instruction.</p>
-          <a class="read" href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+          <h3><a href="https://theverge.com/policy/1059671/ftc-doj-reverse-acquihire-merger-filings" target="_blank" rel="noopener">Regulators warn reverse acquihires can trigger filings</a></h3>
+          <p>The FTC and DOJ warned that hiring a startup&#x27;s team and licensing its technology can still trigger merger reporting rules. Founders weighing that exit should factor in legal review before budgeting for a quick close.</p>
+          <a class="read" href="https://theverge.com/policy/1059671/ftc-doj-reverse-acquihire-merger-filings" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+        </div>
+      </article>
+      <article class="story" data-num="02" style="--accent:#ff5c35">
+        <div>
+          <div class="story-top">
+            <span class="num">02</span>
+            <span class="source">GitHub</span>
+          </div>
+          <h3><a href="https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/" target="_blank" rel="noopener">Keyless CI auth removes a rotation chore</a></h3>
+          <p>GitHub&#x27;s public preview lets trusted Actions workflows authenticate as a GitHub App without storing a private key. It is a small change with a large blast-radius improvement for supply-chain security.</p>
+          <a class="read" href="https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+        </div>
+      </article>
+      </div>
+    </section>
+    <section class="topic" id="section-architecture">
+      <div class="topic-head">
+        <div class="topic-title">
+          <span class="topic-emoji">🏗️</span>
+          <h2>Architecture &amp; Platforms</h2>
+          <span class="topic-count">2 stories</span>
+        </div>
+        <p class="topic-blurb">New building blocks, old failure modes, and the trade-offs behind the diagram.</p>
+      </div>
+      <div class="stories">
+      <article class="story" data-num="01" style="--accent:#7c5cff">
+        <div>
+          <div class="story-top">
+            <span class="num">01</span>
+            <span class="source">ClickHouse</span>
+          </div>
+          <h3><a href="https://clickhouse.com/blog/introducing-jolt-for-postgres" target="_blank" rel="noopener">ClickHouse previews Postgres storage that grows to 256 TiB</a></h3>
+          <p>The private preview puts a fast local write cache in front of managed disks, so Postgres storage can grow without adding compute. Its benchmark looks promising, but test what happens when the active data no longer fits in cache.</p>
+          <a class="read" href="https://clickhouse.com/blog/introducing-jolt-for-postgres" target="_blank" rel="noopener">Read the story <span>↗</span></a>
         </div>
       </article>
       <article class="story" data-num="02" style="--accent:#7c5cff">
         <div>
           <div class="story-top">
             <span class="num">02</span>
-            <span class="source">ClickHouse</span>
+            <span class="source">Vercel</span>
           </div>
-          <h3><a href="https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks" target="_blank" rel="noopener">ClickHouse previews Postgres storage that grows to 256 TiB</a></h3>
-          <p>ClickHouse’s private preview puts a fast local write cache in front of managed disks, letting Postgres storage grow without adding compute. Its own benchmark looks promising, but test what happens when your active data no longer fits in the cache.</p>
-          <a class="read" href="https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+          <h3><a href="https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run" target="_blank" rel="noopener">Vercel drops its 25,000-event cap for workflows that snapshot</a></h3>
+          <p>The opt-in runtime saves workflow state so a long run can resume without replaying its entire history. That keeps a polling loop or long-lived agent from getting slower every time it wakes up.</p>
+          <a class="read" href="https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run" target="_blank" rel="noopener">Read the story <span>↗</span></a>
         </div>
       </article>
-      <article class="story" data-num="03" style="--accent:#0f9b8e">
+      </div>
+    </section>
+    <section class="topic" id="section-ai">
+      <div class="topic-head">
+        <div class="topic-title">
+          <span class="topic-emoji">🤖</span>
+          <h2>AI, Models &amp; Tools</h2>
+          <span class="topic-count">2 stories</span>
+        </div>
+        <p class="topic-blurb">What changed in models and agent infrastructure, and what it means for builders.</p>
+      </div>
+      <div class="stories">
+      <article class="story" data-num="01" style="--accent:#0f9b8e">
         <div>
           <div class="story-top">
-            <span class="num">03</span>
+            <span class="num">01</span>
+            <span class="source">OpenAI</span>
+          </div>
+          <h3><a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">OpenAI&#x27;s live API can listen, speak, and watch at once</a></h3>
+          <p>OpenAI added live video to its voice API, so a model can keep watching a camera or shared screen while it talks. For a support assistant, test whether it notices a skipped step before it gives the next instruction.</p>
+          <a class="read" href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+        </div>
+      </article>
+      <article class="story" data-num="02" style="--accent:#0f9b8e">
+        <div>
+          <div class="story-top">
+            <span class="num">02</span>
+            <span class="source">Mistral</span>
+          </div>
+          <h3><a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Mistral puts its new Nano model on one Hopper GPU</a></h3>
+          <p>Mistral previewed two open-weight models and says Nano can run on a single NVIDIA Hopper GPU. That makes it worth testing whether self-hosting can meet your quality and latency targets before you commit to an API.</p>
+          <a class="read" href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+        </div>
+      </article>
+      </div>
+    </section>
+    <section class="topic" id="section-engineering">
+      <div class="topic-head">
+        <div class="topic-title">
+          <span class="topic-emoji">⚙️</span>
+          <h2>SRE, DevOps &amp; Craft</h2>
+          <span class="topic-count">2 stories</span>
+        </div>
+        <p class="topic-blurb">Reliability, developer experience, and the habits that keep systems humane.</p>
+      </div>
+      <div class="stories">
+      <article class="story" data-num="01" style="--accent:#e4578f">
+        <div>
+          <div class="story-top">
+            <span class="num">01</span>
             <span class="source">AWS</span>
           </div>
-          <h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/" target="_blank" rel="noopener">SageMaker can benchmark against a hard latency target</a></h3>
-          <p>SageMaker now flags which serving setups hit a numeric goal, such as getting 90% of requests under a latency limit. Set that limit before comparing prices so the cheapest setup still meets your users’ needs.</p>
-          <a class="read" href="https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+          <h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-latency-target-benchmarks/" target="_blank" rel="noopener">SageMaker can benchmark against a hard latency target</a></h3>
+          <p>SageMaker now flags which serving setups hit a numeric goal, such as getting 90% of requests under a latency limit. Set that limit before comparing prices so the cheapest setup still meets your users&#x27; needs.</p>
+          <a class="read" href="https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-latency-target-benchmarks/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
         </div>
       </article>
-      <article class="story" data-num="04" style="--accent:#e4578f">
+      <article class="story" data-num="02" style="--accent:#e4578f">
         <div>
           <div class="story-top">
-            <span class="num">04</span>
-            <span class="source">The Verge</span>
-          </div>
-          <h3><a href="https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" target="_blank" rel="noopener">US regulators warn that reverse acquihires can require filings</a></h3>
-          <p>The FTC and DOJ warned that hiring a startup’s team and licensing its technology can still trigger merger reporting rules. Founders weighing that exit should factor in legal review before budgeting for a quick close.</p>
-          <a class="read" href="https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" target="_blank" rel="noopener">Read the story <span>↗</span></a>
-        </div>
-      </article>
-      <article class="story" data-num="05" style="--accent:#c98a04">
-        <div>
-          <div class="story-top">
-            <span class="num">05</span>
+            <span class="num">02</span>
             <span class="source">Riviera Partners</span>
           </div>
-          <h3><a href="https://www.rivierapartners.com/insights/engineering-levels-titles-ai/" target="_blank" rel="noopener">A career ladder that rewards work engineers eliminate</a></h3>
+          <h3><a href="https://www.rivierapartners.com/insights/engineering-career-ladder/" target="_blank" rel="noopener">A career ladder that rewards work engineers eliminate</a></h3>
           <p>Riviera Partners argues for leveling engineers by the decisions they can own and the recurring work they remove. That gives promotion panels a way to reward someone who automated a coordination burden instead of mistaking a lighter workload for less impact.</p>
-          <a class="read" href="https://www.rivierapartners.com/insights/engineering-levels-titles-ai/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+          <a class="read" href="https://www.rivierapartners.com/insights/engineering-career-ladder/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
         </div>
       </article>
+      </div>
+    </section>
+    <section class="topic" id="section-money">
+      <div class="topic-head">
+        <div class="topic-title">
+          <span class="topic-emoji">💸</span>
+          <h2>Money, Markets &amp; Business</h2>
+          <span class="topic-count">2 stories</span>
+        </div>
+        <p class="topic-blurb">Capital, incentives, and the business model behind the technology.</p>
+      </div>
+      <div class="stories">
+      <article class="story" data-num="01" style="--accent:#c98a04">
+        <div>
+          <div class="story-top">
+            <span class="num">01</span>
+            <span class="source">TechCrunch</span>
+          </div>
+          <h3><a href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/" target="_blank" rel="noopener">Crux raises $100M to go beyond energy tax credits</a></h3>
+          <p>Crux raised a Series C to expand an energy-financing platform that started in transferable tax credits and now helps arrange debt and equity. It is a startup playbook worth studying: use one messy transaction to earn a place in the bigger deal.</p>
+          <a class="read" href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+        </div>
+      </article>
+      <article class="story" data-num="02" style="--accent:#c98a04">
+        <div>
+          <div class="story-top">
+            <span class="num">02</span>
+            <span class="source">Databricks</span>
+          </div>
+          <h3><a href="https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms" target="_blank" rel="noopener">Databricks opens its Decisions API</a></h3>
+          <p>Databricks says its purpose-built routing and classification API is 28x faster and 10x cheaper than frontier LLMs for some tasks. The useful lesson is not the benchmark; it is knowing which calls never needed a general-purpose model.</p>
+          <a class="read" href="https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+        </div>
+      </article>
+      </div>
+    </section>
+    
+    <section class="numbers">
+      <div class="numbers-value">28×</div>
+      <div class="numbers-copy">
+        <div class="numbers-label">📈 By the numbers</div>
+        <h2>faster than a frontier model for purpose-built decisions</h2>
+        <p>Databricks says its Decisions API is 28x faster and 10x cheaper than frontier LLMs for routing and classification. Treat the number as a prompt to audit your own traffic: how many calls are genuinely open-ended reasoning, and how many are just structured decisions wearing a chat interface?</p>
+        <a class="numbers-source" href="https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms" target="_blank" rel="noopener">Databricks ↗</a>
+      </div>
+    </section>
+    
+    <section class="learning">
+      <div class="section-label">🧠 Learn today</div>
+      <p class="learning-intro">Two short lessons, tracked across days. One from business, one from technology.</p>
+      <div class="learning-grid">
+      <article class="lesson" style="--accent:#ff5c35">
+        <div class="lesson-top"><span class="lesson-track">🧭 MBA &amp; Business</span><span class="lesson-count">1/8 learned</span></div>
+        <h3>Strategy is choosing what not to do</h3>
+        <p class="lesson-explainer">A strategy is not a list of goals. It is an argument about where to play, how to win, and which attractive options you will deliberately decline so the remaining work can reinforce itself. If two teams can pursue opposite priorities and both claim to follow the strategy, you have a slogan, not a strategy. The test is whether the choice is visible in staffing, roadmap cuts, and what you refuse to sell.</p>
+        <div class="takeaway"><b>Takeaway:</b> A strategy only becomes real when it changes what you stop doing.</div>
+        <div class="lesson-practice"><b>Try it:</b> Write one thing your team should stop doing to make the current strategy credible.</div>
+        <div class="lesson-question">“What attractive opportunity are you saying no to, and why is that no coherent with the rest of your choices?”</div>
+        <div class="progress"><span style="width:12%"></span></div>
+      </article>
+      <article class="lesson" style="--accent:#7c5cff">
+        <div class="lesson-top"><span class="lesson-track">⚙️ SRE &amp; DevOps</span><span class="lesson-count">1/8 learned</span></div>
+        <h3>SLOs and error budgets</h3>
+        <p class="lesson-explainer">An SLI is a measured signal such as the share of successful requests under 300 ms. An SLO puts a target on it, for example 99.9% over 30 days. The gap to 100% is the error budget. The budget turns reliability into an explicit trade-off: while it is healthy, ship faster; when it is exhausted, spend the next cycle on reliability instead of arguing about whether the system is good enough.</p>
+        <div class="takeaway"><b>Takeaway:</b> An error budget converts reliability from an opinion into a scheduling decision.</div>
+        <div class="lesson-practice"><b>Try it:</b> Write one SLI, one SLO, and what you would stop shipping when the budget is exhausted.</div>
+        <div class="lesson-question">“Which user journey would you protect first if you could only measure one SLO this quarter?”</div>
+        <div class="progress"><span style="width:12%"></span></div>
+      </article>
+      </div>
     </section>
 
     <section class="longread">
       <div class="label">📚 Long read of the day</div>
-      <h2><a href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noopener">How we built Intelligent UI in ChatGPT</a></h2>
+      <h2><a href="https://openai.com/index/how-we-built-intelligent-ui-in-chatgpt/" target="_blank" rel="noopener">How we built Intelligent UI in ChatGPT</a></h2>
       <div class="meta">OpenAI Engineering · ~12 min read</div>
-      <blockquote>Why was letting the model write HTML too slow, while prebuilt cards couldn’t even compare two cities side by side? Follow the design that lets a slider work while the answer is still arriving, without snapping it back when more text lands.</blockquote>
-      <a class="button" href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noopener">Read the full piece →</a>
+      <blockquote>Why was letting the model write HTML too slow, while prebuilt cards couldn&#x27;t even compare two cities side by side? Follow the design that lets a slider work while the answer is still arriving, without snapping it back when more text lands.</blockquote>
+      <a class="button" href="https://openai.com/index/how-we-built-intelligent-ui-in-chatgpt/" target="_blank" rel="noopener">Read the full piece →</a>
     </section>
 
     <section class="try">
       <div class="icon">🎯</div>
       <div>
         <h2>Try this today</h2>
-        <p>Take 10 minutes to pick one user-facing API, write down how fast 90% of requests should finish, and compare that target with yesterday’s dashboard.</p>
+        <p>Pick one user-facing API, write down how fast 90% of requests should finish, and compare that target with yesterday&#x27;s dashboard.</p>
       </div>
     </section>
     
     <section class="archive">
       <h2>Previous briefs</h2>
-      <ul class="archive-list"><li><a href="../issues/2026-12-19.html"><span class="date">2026-12-19</span><span class="title">Live video can talk back, Postgres can grow without more CPUs, and a better career ladder rewards the work you made disappear.<small>Saturday, 19 December 2026</small></span></a></li></ul>
+      <ul class="archive-list"><li><a href="../issues/2026-12-19.html"><span class="date">2026-12-19</span><span class="title">Live video that talks back, Postgres that grows without more CPUs, and a career ladder that rewards the work you made disappear.<small>Saturday, 19 December 2026</small></span></a></li></ul>
     </section>
     <footer>
       <span>Curated by Growth Scout · one thoughtful brief a day.</span>

@@ -1,0 +1,124 @@
+{
+  "tracks": {
+    "finance": {
+      "name": "Finance",
+      "emoji": "💰",
+      "goal": "Read a balance sheet, reason about risk, and understand how money compounds.",
+      "lessons": [
+        {"id": "finance-01", "title": "Compounding", "objective": "Explain why compounding is nonlinear and why small differences in rate or time dominate outcomes.", "exercise": "Compare $10k at 7% for 10, 20, and 30 years, then change the rate to 10% and note what changed most."},
+        {"id": "finance-02", "title": "Risk is not volatility", "objective": "Separate volatility from permanent loss and show how position size changes the decision.", "exercise": "Take one holding you know and write the worst permanent-loss scenario, not just a price swing."},
+        {"id": "finance-03", "title": "Time value of money", "objective": "Teach discounting, present value, and why a dollar later is not a dollar now.", "exercise": "Value a $100 payment in 5 years at 8% and explain the gap in one sentence."},
+        {"id": "finance-04", "title": "Diversification and correlation", "objective": "Show why adding imperfectly correlated assets can lower risk without lowering expected return.", "exercise": "Name two assets you assume are uncorrelated and find one shared risk factor that could make them move together."},
+        {"id": "finance-05", "title": "Valuation as a range", "objective": "Explain why valuation is a set of assumptions, not a single number.", "exercise": "Pick a public company and write the three assumptions that would most change its value."},
+        {"id": "finance-06", "title": "Unit economics", "objective": "Teach contribution margin, payback, and the difference between growth and profitable growth.", "exercise": "For a product you use, estimate CAC, gross margin, and payback period using public clues."},
+        {"id": "finance-07", "title": "Cash flow vs profit", "objective": "Explain why a profitable company can run out of cash and which working-capital lines to watch.", "exercise": "List three ways a company can show profit while cash gets tighter."},
+        {"id": "finance-08", "title": "Interest rates and inflation", "objective": "Connect rates, discount rates, inflation, and asset prices without macro hand-waving.", "exercise": "Explain in five lines why higher rates tend to pressure long-duration assets more than short-duration ones."}
+      ]
+    },
+    "mba": {
+      "name": "MBA & Business",
+      "emoji": "🧭",
+      "goal": "Think in trade-offs, incentives, moats, and repeatable business systems.",
+      "lessons": [
+        {"id": "mba-01", "title": "Strategy is choosing what not to do", "objective": "Teach strategy as a coherent set of trade-offs, not a list of goals.", "exercise": "Write one thing your team should stop doing to make the current strategy credible."},
+        {"id": "mba-02", "title": "Moats", "objective": "Compare switching costs, network effects, scale economies, brand, and proprietary technology.", "exercise": "Pick a product you pay for and name its strongest moat, then its weakest."},
+        {"id": "mba-03", "title": "Pricing power", "objective": "Explain value-based pricing, willingness to pay, and segmentation.", "exercise": "Find one product whose price is clearly disconnected from cost and explain why customers still pay."},
+        {"id": "mba-04", "title": "Distribution beats product", "objective": "Show how distribution constraints shape product decisions and market entry.", "exercise": "Map the shortest and longest distribution path for a product you know."},
+        {"id": "mba-05", "title": "Org design follows work", "objective": "Teach team boundaries, ownership, and the cost of coordination.", "exercise": "Name one handoff in your org that exists only because two teams own adjacent work."},
+        {"id": "mba-06", "title": "Incentives and measurement", "objective": "Explain Goodhart's law and how local metrics drift from the real goal.", "exercise": "Take a metric you are measured on and write the behavior it encourages that you would not want."},
+        {"id": "mba-07", "title": "Decision quality vs outcome", "objective": "Separate a good decision process from a lucky or unlucky result.", "exercise": "Recall a recent decision and write what you knew, what you assumed, and what you would repeat."},
+        {"id": "mba-08", "title": "Negotiation as information", "objective": "Teach interests, BATNA, anchoring, and creating value before claiming it.", "exercise": "Prepare a one-paragraph negotiation plan for a small real request this week."}
+      ]
+    },
+    "economics": {
+      "name": "Economics",
+      "emoji": "🌍",
+      "goal": "See incentives, scarcity, and second-order effects in everyday systems.",
+      "lessons": [
+        {"id": "economics-01", "title": "Opportunity cost", "objective": "Explain cost as the best forgone alternative, not just money spent.", "exercise": "Write the opportunity cost of one hour of your calendar tomorrow."},
+        {"id": "economics-02", "title": "Incentives shape behavior", "objective": "Show how rules, prices, and penalties change behavior in predictable and surprising ways.", "exercise": "Find one rule at work or in a product that produces an unintended behavior."},
+        {"id": "economics-03", "title": "Supply, demand, and elasticity", "objective": "Explain how responsiveness to price changes decisions and market outcomes.", "exercise": "Name a product whose demand would barely change at 2x price and explain why."},
+        {"id": "economics-04", "title": "Inflation is relative prices", "objective": "Explain inflation as a change in the unit of account, with winners and losers.", "exercise": "List one group that benefits and one that loses when inflation surprises to the upside."},
+        {"id": "economics-05", "title": "Comparative advantage", "objective": "Show why trade can benefit both sides even when one side is better at everything.", "exercise": "Apply comparative advantage to two engineers splitting coding and review."},
+        {"id": "economics-06", "title": "Externalities", "objective": "Teach costs and benefits that fall on people outside the transaction.", "exercise": "Name one positive and one negative externality in the AI buildout."},
+        {"id": "economics-07", "title": "Game theory basics", "objective": "Explain dominant strategies, coordination, and repeated games.", "exercise": "Describe a coordination problem you have seen and the signal that solved it."},
+        {"id": "economics-08", "title": "Central banks and liquidity", "objective": "Connect policy rates, liquidity, risk appetite, and technology investment.", "exercise": "Write a five-line chain from a rate cut to a startup's hiring plan."}
+      ]
+    },
+    "ai": {
+      "name": "AI & Models",
+      "emoji": "🤖",
+      "goal": "Understand how modern AI systems actually work, where they fail, and how to build with them.",
+      "lessons": [
+        {"id": "ai-01", "title": "Transformers without the math", "objective": "Explain attention, tokens, and why context windows change product design.", "exercise": "Describe one product decision that changes when context is cheap but not free."},
+        {"id": "ai-02", "title": "Embeddings and retrieval", "objective": "Teach semantic search, chunking, and when retrieval beats a bigger model.", "exercise": "Design a retrieval query for a support bot and name one false-positive risk."},
+        {"id": "ai-03", "title": "Prompting vs fine-tuning", "objective": "Compare instructions, examples, RAG, and fine-tuning on cost and control.", "exercise": "Pick a task and choose the cheapest method that could work, then the one you would actually ship."},
+        {"id": "ai-04", "title": "Evals are the product", "objective": "Explain why evaluation sets, labels, and failure taxonomies matter more than demos.", "exercise": "Write five test cases for a feature you use, including one adversarial case."},
+        {"id": "ai-05", "title": "Agents and tool use", "objective": "Teach planning, tool calls, permissions, and why agents fail in loops.", "exercise": "List the three permissions an agent would need to book travel and the risk of each."},
+        {"id": "ai-06", "title": "Context engineering", "objective": "Explain context as a budget: instructions, memory, tools, and retrieved data competing for space.", "exercise": "Sketch what you would keep and cut from a 32k-token prompt for a coding agent."},
+        {"id": "ai-07", "title": "Model routing and cost", "objective": "Show how to route tasks to the cheapest model that clears the quality bar.", "exercise": "Split five tasks into a small model, a frontier model, or deterministic code."},
+        {"id": "ai-08", "title": "AI security and red teaming", "objective": "Teach prompt injection, data exfiltration, tool abuse, and layered defenses.", "exercise": "Write one prompt-injection test for an agent that reads email and can send replies."}
+      ]
+    },
+    "design": {
+      "name": "Design & Product",
+      "emoji": "🎨",
+      "goal": "Make products that are clear, trustworthy, and pleasant to use.",
+      "lessons": [
+        {"id": "design-01", "title": "Hierarchy and scanning", "objective": "Explain visual hierarchy, contrast, and how people scan before they read.", "exercise": "Open one screen you use daily and name the first, second, and third thing your eye sees."},
+        {"id": "design-02", "title": "Information architecture", "objective": "Teach grouping, labels, and navigation that match the user's mental model.", "exercise": "Rename three menu items in a product to be clearer without adding words."},
+        {"id": "design-03", "title": "Progressive disclosure", "objective": "Show how to hide complexity until it is needed without hiding capability.", "exercise": "Pick a dense form and move three fields behind an advanced section."},
+        {"id": "design-04", "title": "Feedback and states", "objective": "Teach loading, empty, error, success, and partial states as part of the design.", "exercise": "List the five states of a search box and one sentence for each."},
+        {"id": "design-05", "title": "Accessibility as quality", "objective": "Explain contrast, focus, keyboard paths, and readable motion.", "exercise": "Tab through one app and note where focus disappears or the order breaks."},
+        {"id": "design-06", "title": "Design systems", "objective": "Show how tokens, components, and constraints create speed and consistency.", "exercise": "Find one repeated UI pattern in your work and name its three variants."},
+        {"id": "design-07", "title": "Onboarding and time to value", "objective": "Explain activation, first-session friction, and the cost of asking too early.", "exercise": "Map the shortest path from signup to one useful outcome for a product you know."},
+        {"id": "design-08", "title": "Experiments and guardrails", "objective": "Teach hypothesis, metric, sample, and guardrail metrics without cargo-culting A/B tests.", "exercise": "Write one hypothesis and one guardrail for a change you want to make."}
+      ]
+    },
+    "architecture": {
+      "name": "Architecture",
+      "emoji": "🏗️",
+      "goal": "Design systems that are simple, observable, and cheap to change.",
+      "lessons": [
+        {"id": "architecture-01", "title": "Boundaries and coupling", "objective": "Explain why module boundaries matter and how coupling shows up in change cost.", "exercise": "Find one place where changing a field requires touching three systems."},
+        {"id": "architecture-02", "title": "Caching and invalidation", "objective": "Teach cache layers, TTLs, and the cost of stale data.", "exercise": "Pick a cache you rely on and write what happens when it is 30 seconds stale."},
+        {"id": "architecture-03", "title": "Queues and backpressure", "objective": "Show how queues absorb bursts, create lag, and fail when consumers fall behind.", "exercise": "Design a queue for image thumbnails and name the metric that tells you it is unhealthy."},
+        {"id": "architecture-04", "title": "Consistency models", "objective": "Compare strong, eventual, and read-your-writes consistency with concrete user impact.", "exercise": "Describe one user flow that breaks under eventual consistency."},
+        {"id": "architecture-05", "title": "Multi-region without hand-waving", "objective": "Teach latency, failover, data gravity, and the real cost of active-active.", "exercise": "List the three hardest parts of making a write-heavy service multi-region."},
+        {"id": "architecture-06", "title": "Idempotency and retries", "objective": "Explain why retries are dangerous and how idempotency keys make them safe.", "exercise": "Find one POST request in your work that would double-charge or double-create on retry."},
+        {"id": "architecture-07", "title": "Observability-driven design", "objective": "Show how logs, metrics, traces, and events shape the system before code exists.", "exercise": "Write the three questions you would need to answer during an incident in a new service."},
+        {"id": "architecture-08", "title": "Cost-aware architecture", "objective": "Teach unit cost, egress, storage tiers, and how cost becomes a design constraint.", "exercise": "Estimate the monthly cost of storing and serving one terabyte of logs."}
+      ]
+    },
+    "security": {
+      "name": "Security",
+      "emoji": "🛡️",
+      "goal": "Think like an attacker, build defenses in layers, and respond without panic.",
+      "lessons": [
+        {"id": "security-01", "title": "Threat modeling", "objective": "Teach assets, actors, trust boundaries, and attack paths in one pass.", "exercise": "Draw the trust boundaries for a web app with an admin panel and a webhook."},
+        {"id": "security-02", "title": "Authentication vs authorization", "objective": "Separate identity proof from permission checks and show common mistakes.", "exercise": "Find one endpoint you assume is protected and write the authorization test you would run."},
+        {"id": "security-03", "title": "Least privilege", "objective": "Explain blast radius, role design, and temporary credentials.", "exercise": "List three permissions a CI job has that it probably does not need."},
+        {"id": "security-04", "title": "Secrets management", "objective": "Teach storage, rotation, scoping, and leakage detection.", "exercise": "Search one repo for a hard-coded token pattern and write the rotation plan."},
+        {"id": "security-05", "title": "Supply chain security", "objective": "Explain dependencies, build provenance, signing, and artifact trust.", "exercise": "Pick one dependency in your stack and trace how you would verify its build."},
+        {"id": "security-06", "title": "Detection engineering", "objective": "Show how to turn a threat into a signal with low false positives.", "exercise": "Write one detection rule for a cloud key used from two countries in ten minutes."},
+        {"id": "security-07", "title": "Incident response", "objective": "Teach roles, containment, evidence, and communication under pressure.", "exercise": "Draft the first five actions after a leaked production API key."},
+        {"id": "security-08", "title": "Blockchain security basics", "objective": "Explain reentrancy, oracle manipulation, private-key risk, and bridge trust.", "exercise": "Pick one DeFi attack class and write the invariant it violated."}
+      ]
+    },
+    "sre": {
+      "name": "SRE & DevOps",
+      "emoji": "⚙️",
+      "goal": "Run systems reliably without turning operations into heroics.",
+      "lessons": [
+        {"id": "sre-01", "title": "SLOs and error budgets", "objective": "Teach user-centric SLIs, SLOs, and how error budgets change priorities.", "exercise": "Write one SLI, one SLO, and what you would stop shipping when the budget is exhausted."},
+        {"id": "sre-02", "title": "Incident command", "objective": "Explain roles, communication cadence, and decision-making during an incident.", "exercise": "Write the first three updates an incident commander should send."},
+        {"id": "sre-03", "title": "Toil and automation", "objective": "Identify repetitive work, measure it, and automate the highest-leverage part first.", "exercise": "List one weekly task and the smallest automation that would remove half of it."},
+        {"id": "sre-04", "title": "Capacity and load", "objective": "Teach headroom, saturation, queueing, and load testing with a target.", "exercise": "Pick a service and name the first resource that will saturate at 3x traffic."},
+        {"id": "sre-05", "title": "Postmortems that change systems", "objective": "Move from blame to contributing factors and concrete prevention.", "exercise": "Take a recent miss and write one systemic fix, not a reminder."},
+        {"id": "sre-06", "title": "Change management", "objective": "Explain progressive delivery, canaries, feature flags, and rollback speed.", "exercise": "Design a canary plan for a database migration."},
+        {"id": "sre-07", "title": "On-call health", "objective": "Teach alert quality, paging load, runbooks, and sustainable rotations.", "exercise": "List the noisiest alert you know and decide if it should page, ticket, or disappear."},
+        {"id": "sre-08", "title": "Chaos engineering", "objective": "Explain hypothesis-driven failure injection and the guardrails that keep it safe.", "exercise": "Write one chaos experiment for a dependency timeout and the expected user impact."}
+      ]
+    }
+  }
+}
