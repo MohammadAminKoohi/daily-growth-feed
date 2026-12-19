@@ -1,5 +1,14 @@
 {
   "version": 1,
-  "completed": {},
-  "days": []
+  "completed": {
+    "mba": [
+      "mba-01"
+    ],
+    "sre": [
+      "sre-01"
+    ]
+  },
+  "days": [
+    "2026-12-19"
+  ]
 }
