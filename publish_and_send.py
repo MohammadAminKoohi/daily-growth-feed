@@ -25,6 +25,7 @@ FEEDS = ROOT / "feeds"
 LEARNING = ROOT / "learning"
 LOGS = ROOT / "logs"
 BASE_URL = "https://mohammadaminkoohi.github.io/daily-growth-feed"
+FEEDBACK_URL = "https://github.com/MohammadAminKoohi/daily-growth-feed/issues/new?template=feedback.yml"
 CHROME = Path("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 TG_CONFIG = Path.home() / ".hamctl" / "telegram-bridge" / "config.json"
 ACCENTS = ["#ff5c35", "#7c5cff", "#0f9b8e", "#e4578f", "#c98a04"]
@@ -232,6 +233,49 @@ def load_feed(path: Path) -> dict:
     }
 
 
+def normalize_url(url: str) -> str:
+    parts = urllib.parse.urlsplit(url.lower())
+    return f"{parts.scheme}://{parts.netloc}{parts.path.rstrip('/')}"
+
+
+def check_duplicates(feed: dict) -> None:
+    seen = {}
+    cutoff = dt.date.fromisoformat(feed["date"]) - dt.timedelta(days=30)
+    for path in FEEDS.glob("*.json"):
+        try:
+            other = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        if other.get("date") == feed["date"] or "sections" not in other:
+            continue
+        try:
+            if dt.date.fromisoformat(other["date"]) < cutoff:
+                continue
+        except (KeyError, ValueError):
+            continue
+        for section in other.get("sections", []):
+            for story in section.get("stories", []):
+                seen[normalize_url(story.get("url", ""))] = (other["date"], story.get("headline", ""))
+        long_read = other.get("long_read") or {}
+        if long_read.get("url"):
+            seen[normalize_url(long_read["url"])] = (other["date"], long_read.get("title", ""))
+    local = {}
+    for section in feed["sections"]:
+        for story in section["stories"]:
+            url = normalize_url(story["url"])
+            if url in local:
+                raise SystemExit(f"story URL appears twice in this issue: {story['headline']}")
+            local[url] = story["headline"]
+    url = normalize_url(feed["long_read"]["url"])
+    if url in local:
+        raise SystemExit("the long read URL is also used by a story")
+    local[url] = feed["long_read"]["title"]
+    for url, title in local.items():
+        if url in seen:
+            date, previous = seen[url]
+            raise SystemExit(f"already covered on {date}: {title} ({previous}); replace it")
+
+
 def pretty_date(date: str) -> str:
     return dt.date.fromisoformat(date).strftime(DISPLAY_DATE)
 
@@ -279,13 +323,14 @@ def page_shell(title: str, description: str, date: str, body: str, root: str) ->
       <a class="brand" href="{root}index.html">DAILY <span>GROWTH</span></a>
       <nav>
         <a href="{root}issues/">Archive</a>
+        <a href="{root}reviews/">Reviews</a>
         <a href="{root}index.html">Latest</a>
       </nav>
     </header>
     {body}
     <footer>
       <span>Curated by Growth Scout · one thoughtful brief a day.</span>
-      <span><a href="{root}issues/">Browse the archive</a></span>
+      <span><a href="{root}issues/">Archive</a> · <a href="{FEEDBACK_URL}" target="_blank" rel="noopener">Send feedback</a></span>
     </footer>
   </div>
 </body>
@@ -626,6 +671,7 @@ def send_telegram(feed: dict, issue_url: str, cover: Path) -> None:
                 {"text": "⚡ Long read", "url": long_read["url"]},
                 {"text": "🏆 Top story", "url": feed["sections"][0]["stories"][0]["url"]},
             ],
+            [{"text": "💬 Tell the editor", "url": FEEDBACK_URL}],
         ]
     }, ensure_ascii=False)
     caption = (
@@ -699,6 +745,7 @@ def main() -> int:
         return 2
     feed = load_feed(Path(sys.argv[1]))
     validate_lessons(feed)
+    check_duplicates(feed)
     issue_url, cover = render_site(feed)
     print(f"built {issue_url}")
     if "--build-only" in sys.argv:

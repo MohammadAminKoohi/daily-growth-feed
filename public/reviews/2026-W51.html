@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weekly review · 2026-W51 · Daily Growth Feed</title>
+  <meta name="description" content="A weekly retrieval-practice review of the Daily Growth Feed.">
+  <meta property="og:title" content="Weekly review · 2026-W51 · Daily Growth Feed">
+  <meta property="og:description" content="A weekly retrieval-practice review of the Daily Growth Feed.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://mohammadaminkoohi.github.io/daily-growth-feed/covers/2026-12-19.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <a class="brand" href="../index.html">DAILY <span>GROWTH</span></a>
+      <nav>
+        <a href="../issues/">Archive</a>
+        <a href="../reviews/">Reviews</a>
+        <a href="../index.html">Latest</a>
+      </nav>
+    </header>
+    
+    <section class="hero">
+      <div>
+        <div class="kicker">Weekly review · 2026-W51 · Saturday, 19 December 2026</div>
+        <h1>What stuck, what faded, and what to revisit.</h1>
+      </div>
+      <aside class="hero-side">
+        <p>Retrieval practice beats rereading. Answer each question before you reveal the takeaway.</p>
+        <div class="hero-stats"><span class="pill">2 questions</span><span class="pill">1 day streak</span><span class="pill">2/64 lessons</span></div>
+      </aside>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat"><div class="big">1</div><div class="label">Issues read</div></div>
+      <div class="stat"><div class="big">2</div><div class="label">Lessons learned</div></div>
+      <div class="stat"><div class="big">2</div><div class="label">Tracks touched</div></div>
+      <div class="stat"><div class="big">1</div><div class="label">Day streak</div></div>
+    </section>
+
+    <div class="section-label">🔁 Retrieval practice</div>
+    <section class="learning-grid">
+      <article class="lesson quiz-card" style="--accent:#ff5c35">
+        <div class="lesson-top"><span class="lesson-track">🧭 MBA &amp; Business</span><span class="lesson-count">learned 2026-12-19</span></div>
+        <h3>Strategy is choosing what not to do</h3>
+        <p class="lesson-question">What evidence would convince you to make an exception without reopening the whole backlog?</p>
+        <details><summary>Reveal the answer</summary><p><b>Takeaway:</b> A strategy becomes real when it frees capacity for a choice you can test.</p><p>Imagine a platform team whose goal is to cut the time it takes product teams to ship a change. It could build a self-service deployment path or keep accepting bespoke requests for every team. Both sound helpful, but every exception consumes time the team needs to make the standard path usable. A coherent strategy ties the choice to the problem: invest in the two deployment patterns most teams use, and support new exceptions only when a clear business need justifies their cost. Then check whether setup time falls and whether teams adopt the standard path. If adoption stalls because a common use case is missing, revisit the boundary. The trade-off makes capacity available now, and the measurements tell you when the choice needs to change.</p></details>
+      </article>
+      <article class="lesson quiz-card" style="--accent:#7c5cff">
+        <div class="lesson-top"><span class="lesson-track">⚙️ SRE &amp; DevOps</span><span class="lesson-count">learned 2026-12-19</span></div>
+        <h3>SLOs and error budgets</h3>
+        <p class="lesson-question">Which customer failure could your proposed indicator miss even while the budget looks healthy?</p>
+        <details><summary>Reveal the answer</summary><p><b>Takeaway:</b> An error budget turns user-visible reliability into a shared decision about what to ship next.</p><p>Start with a user action, such as loading an invoice. A service-level indicator measures the share of eligible invoice requests that return successfully within 400 milliseconds. A service-level objective sets the target: say 99.9% over a rolling 30 days. With one million eligible requests, the remaining 0.1% is an error budget of 1,000 bad requests, whether they fail outright or finish too slowly. If one release causes 500 bad requests, it spends half that budget even if the fleet looks healthy on average. Agree in advance what happens when the budget runs out: pause risky feature rollouts, keep shipping fixes that restore reliability, and review the largest causes of budget loss. Keep tracking how fast the budget is disappearing so a sudden failure gets attention before the whole window is spent.</p></details>
+      </article></section>
+
+    <section class="review-next">
+      <div>
+        <div class="section-label">🎯 Next week's focus</div>
+        <ul><li><b>💰 Finance</b> — 0/8 learned</li><li><b>🤖 AI &amp; Models</b> — 0/8 learned</li></ul>
+      </div>
+      <div>
+        <div class="section-label">📚 Coverage so far</div>
+        <ul class="coverage-list"><li><span>🛡️ Security &amp; Attacks</span><b>2</b></li><li><span>🏗️ Architecture &amp; Platforms</span><b>2</b></li><li><span>🤖 AI, Models &amp; Tools</span><b>2</b></li><li><span>⚙️ SRE, DevOps &amp; Craft</span><b>2</b></li><li><span>💸 Money, Markets &amp; Business</span><b>2</b></li></ul>
+      </div>
+    </section>
+    
+    <footer>
+      <span>Curated by Growth Scout · one thoughtful brief a day.</span>
+      <span><a href="../issues/">Archive</a> · <a href="https://github.com/MohammadAminKoohi/daily-growth-feed/issues/new?template=feedback.yml" target="_blank" rel="noopener">Send feedback</a></span>
+    </footer>
+  </div>
+</body>
+</html>

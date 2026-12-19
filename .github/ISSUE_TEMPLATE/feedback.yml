@@ -1,0 +1,20 @@
+name: Reader feedback
+description: Tell Growth Scout what to change, add, or drop in the daily paper.
+title: "[Feedback] "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What should change?
+      description: Be specific. Topics to add or drop, depth, tone, section balance, or a lesson that was too basic or too advanced.
+      placeholder: "Example: less funding news, more blockchain security and SRE incident write-ups. The finance lessons can go deeper."
+    validations:
+      required: true
+  - type: input
+    id: example
+    attributes:
+      label: Example or source (optional)
+      placeholder: A link, a topic, or a lesson ID
+    validations:
+      required: false
