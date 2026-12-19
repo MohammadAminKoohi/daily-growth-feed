@@ -76,7 +76,10 @@ def safe_url(value) -> str:
 
 
 def load_feed(path: Path) -> dict:
-    data = json.loads(path.read_text(encoding="utf-8"))
+    text = path.read_text(encoding="utf-8").strip()
+    if text.startswith("```"):
+        text = "\n".join(text.splitlines()[1:]).rsplit("```", 1)[0].strip()
+    data = json.loads(text)
     if not isinstance(data, dict):
         raise SystemExit("feed JSON must be an object")
     date = data.get("date") or dt.date.today().isoformat()
