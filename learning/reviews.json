@@ -1,0 +1,23 @@
+{
+  "lessons": {
+    "mba-01": {
+      "reviews": 1,
+      "last_reviewed": "2026-12-19"
+    },
+    "sre-01": {
+      "reviews": 1,
+      "last_reviewed": "2026-12-19"
+    }
+  },
+  "weeks": [
+    {
+      "week": "2026-W51",
+      "date": "2026-12-19",
+      "url": "https://mohammadaminkoohi.github.io/daily-growth-feed/reviews/2026-W51.html",
+      "lesson_ids": [
+        "mba-01",
+        "sre-01"
+      ]
+    }
+  ]
+}
