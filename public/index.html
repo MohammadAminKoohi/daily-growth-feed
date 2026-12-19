@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Saturday, 19 December 2026 · Daily Growth Feed</title>
-  <meta name="description" content="One GPU for a new model, a million sandboxes on one cluster, and the human bottleneck neither can fix.">
+  <meta name="description" content="Live video can talk back, Postgres can grow without more CPUs, and a better career ladder rewards the work you made disappear.">
   <meta property="og:title" content="Saturday, 19 December 2026 · Daily Growth Feed">
-  <meta property="og:description" content="One GPU for a new model, a million sandboxes on one cluster, and the human bottleneck neither can fix.">
+  <meta property="og:description" content="Live video can talk back, Postgres can grow without more CPUs, and a better career ladder rewards the work you made disappear.">
   <meta property="og:type" content="article">
   <meta property="og:image" content="https://mohammadaminkoohi.github.io/daily-growth-feed/covers/2026-12-19.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -26,7 +26,7 @@
     <section class="hero">
       <div>
         <div class="kicker">Saturday, 19 December 2026 · Latest issue</div>
-        <h1>One GPU for a new model, a million sandboxes on one cluster, and the human bottleneck neither can fix.</h1>
+        <h1>Live video can talk back, Postgres can grow without more CPUs, and a better career ladder rewards the work you made disappear.</h1>
       </div>
       <aside class="hero-side">
         <p>The short, high-signal brief for people who build things. Five stories, one long read, and one experiment worth trying.</p>
@@ -41,82 +41,82 @@
 
     <div class="section-label">Five things worth your attention</div>
     <section class="stories">
-      <article class="story featured" style="--accent:#ff5c35">
+      <article class="story featured" data-num="01" style="--accent:#ff5c35">
         <div>
           <div class="story-top">
             <span class="num">01</span>
-            <span class="source">Mistral</span>
+            <span class="source">OpenAI</span>
           </div>
-          <h3><a href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Mistral puts its new Nano model on one Hopper GPU</a></h3>
-          <p>Mistral previewed two open-weight models and says Nano can run on a single NVIDIA Hopper GPU. That makes it worth testing whether self-hosting can meet your quality and latency targets before you commit to an API.</p>
-          <a class="read" href="https://mistral.ai/news/mistral-5/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+          <h3><a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">OpenAI’s live API can listen, speak, and watch at once</a></h3>
+          <p>OpenAI added live video to its voice API, so a model can keep watching a camera or shared screen while it talks. For a support assistant, test whether it notices a skipped step before it gives the next instruction.</p>
+          <a class="read" href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
         </div>
       </article>
-      <article class="story" style="--accent:#7c5cff">
+      <article class="story" data-num="02" style="--accent:#7c5cff">
         <div>
           <div class="story-top">
             <span class="num">02</span>
-            <span class="source">Vercel</span>
+            <span class="source">ClickHouse</span>
           </div>
-          <h3><a href="https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run" target="_blank" rel="noopener">Vercel drops its 25,000-event cap for workflows that snapshot</a></h3>
-          <p>Vercel&#x27;s opt-in runtime saves workflow state so a run can resume without replaying its entire history. That keeps a long-lived chat or polling loop from getting slower every time it wakes up.</p>
-          <a class="read" href="https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+          <h3><a href="https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks" target="_blank" rel="noopener">ClickHouse previews Postgres storage that grows to 256 TiB</a></h3>
+          <p>ClickHouse’s private preview puts a fast local write cache in front of managed disks, letting Postgres storage grow without adding compute. Its own benchmark looks promising, but test what happens when your active data no longer fits in the cache.</p>
+          <a class="read" href="https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks" target="_blank" rel="noopener">Read the story <span>↗</span></a>
         </div>
       </article>
-      <article class="story" style="--accent:#0f9b8e">
+      <article class="story" data-num="03" style="--accent:#0f9b8e">
         <div>
           <div class="story-top">
             <span class="num">03</span>
-            <span class="source">Google Cloud</span>
+            <span class="source">AWS</span>
           </div>
-          <h3><a href="https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/" target="_blank" rel="noopener">Google starts a million sandboxes in under 28 seconds</a></h3>
-          <p>Google hit that mark on one Kubernetes cluster in a burst test using temporary database settings. Its separate test with durable storage is the one to study if your system must recover state as well as start fast.</p>
-          <a class="read" href="https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+          <h3><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/" target="_blank" rel="noopener">SageMaker can benchmark against a hard latency target</a></h3>
+          <p>SageMaker now flags which serving setups hit a numeric goal, such as getting 90% of requests under a latency limit. Set that limit before comparing prices so the cheapest setup still meets your users’ needs.</p>
+          <a class="read" href="https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
         </div>
       </article>
-      <article class="story" style="--accent:#e4578f">
+      <article class="story" data-num="04" style="--accent:#e4578f">
         <div>
           <div class="story-top">
             <span class="num">04</span>
-            <span class="source">TechCrunch</span>
+            <span class="source">The Verge</span>
           </div>
-          <h3><a href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/" target="_blank" rel="noopener">Crux raises $100M to go beyond energy tax credits</a></h3>
-          <p>Crux raised a Series C to expand an energy-financing platform that started in transferable tax credits and now helps arrange debt and equity. It&#x27;s a startup playbook worth studying: use one messy transaction to earn a place in the bigger deal.</p>
-          <a class="read" href="https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+          <h3><a href="https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" target="_blank" rel="noopener">US regulators warn that reverse acquihires can require filings</a></h3>
+          <p>The FTC and DOJ warned that hiring a startup’s team and licensing its technology can still trigger merger reporting rules. Founders weighing that exit should factor in legal review before budgeting for a quick close.</p>
+          <a class="read" href="https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" target="_blank" rel="noopener">Read the story <span>↗</span></a>
         </div>
       </article>
-      <article class="story" style="--accent:#c98a04">
+      <article class="story" data-num="05" style="--accent:#c98a04">
         <div>
           <div class="story-top">
             <span class="num">05</span>
-            <span class="source">X-Team</span>
+            <span class="source">Riviera Partners</span>
           </div>
-          <h3><a href="https://x-team.com/kmf-podcast/future-of-software-engineering-jonathan-su-procurify" target="_blank" rel="noopener">A hiring question for when code gets cheap</a></h3>
-          <p>Procurify&#x27;s tech chief asks candidates what they chose not to build. The answer can reveal whether they know how to protect scarce review time and cut work that won&#x27;t help customers.</p>
-          <a class="read" href="https://x-team.com/kmf-podcast/future-of-software-engineering-jonathan-su-procurify" target="_blank" rel="noopener">Read the story <span>↗</span></a>
+          <h3><a href="https://www.rivierapartners.com/insights/engineering-levels-titles-ai/" target="_blank" rel="noopener">A career ladder that rewards work engineers eliminate</a></h3>
+          <p>Riviera Partners argues for leveling engineers by the decisions they can own and the recurring work they remove. That gives promotion panels a way to reward someone who automated a coordination burden instead of mistaking a lighter workload for less impact.</p>
+          <a class="read" href="https://www.rivierapartners.com/insights/engineering-levels-titles-ai/" target="_blank" rel="noopener">Read the story <span>↗</span></a>
         </div>
       </article>
     </section>
 
     <section class="longread">
       <div class="label">📚 Long read of the day</div>
-      <h2><a href="https://dev.to/exante_technology/how-ai-is-reshaping-an-engineering-organisation-three-transformations-on-the-path-to-product-3afd" target="_blank" rel="noopener">How AI is reshaping an engineering organisation: three transformations on the path to product engineering at EXANTE</a></h2>
-      <div class="meta">EXANTE Technology · ~12 min read</div>
-      <blockquote>Faster coding exposed slow reviews, testing and handoffs, so EXANTE gave engineers ownership from problem to production. Read for the tiny proxy change that overloaded a database and forced the team to rethink who owns cross-team checks.</blockquote>
-      <a class="button" href="https://dev.to/exante_technology/how-ai-is-reshaping-an-engineering-organisation-three-transformations-on-the-path-to-product-3afd" target="_blank" rel="noopener">Read the full piece →</a>
+      <h2><a href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noopener">How we built Intelligent UI in ChatGPT</a></h2>
+      <div class="meta">OpenAI Engineering · ~12 min read</div>
+      <blockquote>Why was letting the model write HTML too slow, while prebuilt cards couldn’t even compare two cities side by side? Follow the design that lets a slider work while the answer is still arriving, without snapping it back when more text lands.</blockquote>
+      <a class="button" href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noopener">Read the full piece →</a>
     </section>
 
     <section class="try">
       <div class="icon">🎯</div>
       <div>
         <h2>Try this today</h2>
-        <p>Spend 10 minutes on one open pull request: name the riskiest change, the check that would catch it, and who owns that check.</p>
+        <p>Take 10 minutes to pick one user-facing API, write down how fast 90% of requests should finish, and compare that target with yesterday’s dashboard.</p>
       </div>
     </section>
     
     <section class="archive">
       <h2>Previous briefs</h2>
-      <ul class="archive-list"><li><a href="issues/2026-12-19.html"><span class="date">2026-12-19</span><span class="title">One GPU for a new model, a million sandboxes on one cluster, and the human bottleneck neither can fix.<small>Saturday, 19 December 2026</small></span></a></li></ul>
+      <ul class="archive-list"><li><a href="issues/2026-12-19.html"><span class="date">2026-12-19</span><span class="title">Live video can talk back, Postgres can grow without more CPUs, and a better career ladder rewards the work you made disappear.<small>Saturday, 19 December 2026</small></span></a></li></ul>
     </section>
     <footer>
       <span>Curated by Growth Scout · one thoughtful brief a day.</span>

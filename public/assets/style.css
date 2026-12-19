@@ -180,6 +180,19 @@ nav a:hover { color: var(--ink); }
   align-items: end;
   padding: 34px;
 }
+.story.featured::after {
+  content: attr(data-num);
+  position: absolute;
+  right: 26px;
+  bottom: -26px;
+  font-family: var(--serif);
+  font-size: 12rem;
+  line-height: 1;
+  font-weight: 650;
+  letter-spacing: -.06em;
+  color: color-mix(in srgb, var(--accent) 14%, transparent);
+  pointer-events: none;
+}
 .story-top {
   display: flex;
   align-items: center;
@@ -248,11 +261,11 @@ nav a:hover { color: var(--ink); }
 }
 .longread h2 {
   font-family: var(--serif);
-  font-size: clamp(1.9rem, 4vw, 3.2rem);
+  font-size: clamp(1.9rem, 3.6vw, 2.7rem);
   line-height: 1.1;
   letter-spacing: -.025em;
   margin: 0 0 12px;
-  max-width: 17ch;
+  max-width: 21ch;
 }
 .longread h2 a:hover { color: var(--gold); }
 .longread .meta {

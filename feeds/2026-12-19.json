@@ -1,44 +1,44 @@
 {
   "date": "2026-12-19",
-  "intro": "One GPU for a new model, a million sandboxes on one cluster, and the human bottleneck neither can fix.",
+  "intro": "Live video can talk back, Postgres can grow without more CPUs, and a better career ladder rewards the work you made disappear.",
   "stories": [
     {
-      "headline": "Mistral puts its new Nano model on one Hopper GPU",
-      "blurb": "Mistral previewed two open-weight models and says Nano can run on a single NVIDIA Hopper GPU. That makes it worth testing whether self-hosting can meet your quality and latency targets before you commit to an API.",
-      "source": "Mistral",
-      "url": "https://mistral.ai/news/mistral-5/"
+      "headline": "OpenAI’s live API can listen, speak, and watch at once",
+      "blurb": "OpenAI added live video to its voice API, so a model can keep watching a camera or shared screen while it talks. For a support assistant, test whether it notices a skipped step before it gives the next instruction.",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
     },
     {
-      "headline": "Vercel drops its 25,000-event cap for workflows that snapshot",
-      "blurb": "Vercel's opt-in runtime saves workflow state so a run can resume without replaying its entire history. That keeps a long-lived chat or polling loop from getting slower every time it wakes up.",
-      "source": "Vercel",
-      "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run"
+      "headline": "ClickHouse previews Postgres storage that grows to 256 TiB",
+      "blurb": "ClickHouse’s private preview puts a fast local write cache in front of managed disks, letting Postgres storage grow without adding compute. Its own benchmark looks promising, but test what happens when your active data no longer fits in the cache.",
+      "source": "ClickHouse",
+      "url": "https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks"
     },
     {
-      "headline": "Google starts a million sandboxes in under 28 seconds",
-      "blurb": "Google hit that mark on one Kubernetes cluster in a burst test using temporary database settings. Its separate test with durable storage is the one to study if your system must recover state as well as start fast.",
-      "source": "Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/"
+      "headline": "SageMaker can benchmark against a hard latency target",
+      "blurb": "SageMaker now flags which serving setups hit a numeric goal, such as getting 90% of requests under a latency limit. Set that limit before comparing prices so the cheapest setup still meets your users’ needs.",
+      "source": "AWS",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/"
     },
     {
-      "headline": "Crux raises $100M to go beyond energy tax credits",
-      "blurb": "Crux raised a Series C to expand an energy-financing platform that started in transferable tax credits and now helps arrange debt and equity. It's a startup playbook worth studying: use one messy transaction to earn a place in the bigger deal.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
+      "headline": "US regulators warn that reverse acquihires can require filings",
+      "blurb": "The FTC and DOJ warned that hiring a startup’s team and licensing its technology can still trigger merger reporting rules. Founders weighing that exit should factor in legal review before budgeting for a quick close.",
+      "source": "The Verge",
+      "url": "https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
     },
     {
-      "headline": "A hiring question for when code gets cheap",
-      "blurb": "Procurify's tech chief asks candidates what they chose not to build. The answer can reveal whether they know how to protect scarce review time and cut work that won't help customers.",
-      "source": "X-Team",
-      "url": "https://x-team.com/kmf-podcast/future-of-software-engineering-jonathan-su-procurify"
+      "headline": "A career ladder that rewards work engineers eliminate",
+      "blurb": "Riviera Partners argues for leveling engineers by the decisions they can own and the recurring work they remove. That gives promotion panels a way to reward someone who automated a coordination burden instead of mistaking a lighter workload for less impact.",
+      "source": "Riviera Partners",
+      "url": "https://www.rivierapartners.com/insights/engineering-levels-titles-ai/"
     }
   ],
   "long_read": {
-    "title": "How AI is reshaping an engineering organisation: three transformations on the path to product engineering at EXANTE",
-    "source": "EXANTE Technology",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "source": "OpenAI Engineering",
     "minutes": 12,
-    "hook": "Faster coding exposed slow reviews, testing and handoffs, so EXANTE gave engineers ownership from problem to production. Read for the tiny proxy change that overloaded a database and forced the team to rethink who owns cross-team checks.",
-    "url": "https://dev.to/exante_technology/how-ai-is-reshaping-an-engineering-organisation-three-transformations-on-the-path-to-product-3afd"
+    "hook": "Why was letting the model write HTML too slow, while prebuilt cards couldn’t even compare two cities side by side? Follow the design that lets a slider work while the answer is still arriving, without snapping it back when more text lands.",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui"
   },
-  "try_this": "Spend 10 minutes on one open pull request: name the riskiest change, the check that would catch it, and who owns that check."
+  "try_this": "Take 10 minutes to pick one user-facing API, write down how fast 90% of requests should finish, and compare that target with yesterday’s dashboard."
 }
