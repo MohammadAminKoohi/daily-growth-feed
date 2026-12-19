@@ -1,24 +1,24 @@
 {
   "date": "2026-12-19",
-  "intro": "Live video that talks back, Postgres that grows without more CPUs, and a career ladder that rewards the work you made disappear.",
+  "intro": "Build jobs can shed stored keys, long workflows can shed replay time, and hiring a startup’s team may still count as buying its assets.",
   "sections": [
     {
       "id": "security",
       "title": "Security & Attacks",
       "emoji": "🛡️",
-      "blurb": "New attack paths, defenses that hold, and the trust assumptions worth re-checking.",
+      "blurb": "Two ways to reduce risk: remove a standing credential and investigate before closing a patch ticket.",
       "stories": [
         {
-          "headline": "Regulators warn reverse acquihires can trigger filings",
-          "blurb": "The FTC and DOJ warned that hiring a startup's team and licensing its technology can still trigger merger reporting rules. Founders weighing that exit should factor in legal review before budgeting for a quick close.",
-          "source": "The Verge",
-          "url": "https://theverge.com/policy/1059671/ftc-doj-reverse-acquihire-merger-filings"
+          "headline": "GitHub Actions can trade workflow identity for app access",
+          "blurb": "GitHub is previewing short-lived app access tokens for trusted Actions workflows without a stored app private key. Count the workflows and branches that need access before migrating, because the preview limits each app to ten trust policies.",
+          "source": "GitHub Changelog",
+          "url": "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
         },
         {
-          "headline": "Keyless CI auth removes a rotation chore",
-          "blurb": "GitHub's public preview lets trusted Actions workflows authenticate as a GitHub App without storing a private key. It is a small change with a large blast-radius improvement for supply-chain security.",
-          "source": "GitHub",
-          "url": "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+          "headline": "Barracuda gateway patch stops new attacks, not old damage",
+          "blurb": "Barracuda fixed an Email Security Gateway flaw after confirming attacks against some appliances. Verify the patch on each gateway and investigate signs of compromise separately, since updating does not undo changes made before the fix.",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
         }
       ]
     },
@@ -26,17 +26,17 @@
       "id": "architecture",
       "title": "Architecture & Platforms",
       "emoji": "🏗️",
-      "blurb": "New building blocks, old failure modes, and the trade-offs behind the diagram.",
+      "blurb": "A database separates disk from compute, and a workflow runtime separates current state from history.",
       "stories": [
         {
-          "headline": "ClickHouse previews Postgres storage that grows to 256 TiB",
-          "blurb": "The private preview puts a fast local write cache in front of managed disks, so Postgres storage can grow without adding compute. Its benchmark looks promising, but test what happens when the active data no longer fits in cache.",
+          "headline": "ClickHouse previews Postgres storage up to 256 TiB",
+          "blurb": "ClickHouse is privately previewing managed Postgres disks that grow independently of compute, with fast local storage caching writes before they reach the backing disks. Before moving a write-heavy service, measure its slowest requests under sustained load and test recovery after losing the host.",
           "source": "ClickHouse",
-          "url": "https://clickhouse.com/blog/introducing-jolt-for-postgres"
+          "url": "https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks"
         },
         {
           "headline": "Vercel drops its 25,000-event cap for workflows that snapshot",
-          "blurb": "The opt-in runtime saves workflow state so a long run can resume without replaying its entire history. That keeps a polling loop or long-lived agent from getting slower every time it wakes up.",
+          "blurb": "Vercel’s opt-in runtime saves a copy of workflow state and replays only the events that came after it. Benchmark both runtimes before moving a mixed workload, because snapshots help long-running sessions while short runs can be slower.",
           "source": "Vercel",
           "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run"
         }
@@ -46,18 +46,18 @@
       "id": "ai",
       "title": "AI, Models & Tools",
       "emoji": "🤖",
-      "blurb": "What changed in models and agent infrastructure, and what it means for builders.",
+      "blurb": "One model watches while it talks, and another lets you bring your own GPU.",
       "stories": [
         {
-          "headline": "OpenAI's live API can listen, speak, and watch at once",
-          "blurb": "OpenAI added live video to its voice API, so a model can keep watching a camera or shared screen while it talks. For a support assistant, test whether it notices a skipped step before it gives the next instruction.",
+          "headline": "OpenAI’s live model can watch video while it speaks",
+          "blurb": "OpenAI added live video to its realtime model so it can observe a camera feed or shared screen while speaking. For a support assistant, test whether it notices a skipped step before it tells a customer what to do next.",
           "source": "OpenAI",
           "url": "https://openai.com/index/introducing-gpt-live-1-2/"
         },
         {
-          "headline": "Mistral puts its new Nano model on one Hopper GPU",
-          "blurb": "Mistral previewed two open-weight models and says Nano can run on a single NVIDIA Hopper GPU. That makes it worth testing whether self-hosting can meet your quality and latency targets before you commit to an API.",
-          "source": "Mistral",
+          "headline": "Mistral previews a Nano model that fits on one Hopper GPU",
+          "blurb": "Mistral previewed two open-weight models and says the smaller Nano can run on a single NVIDIA Hopper GPU. Compare quality and response time under your own traffic, and check the license before budgeting for commercial self-hosting.",
+          "source": "Mistral AI",
           "url": "https://mistral.ai/news/mistral-5/"
         }
       ]
@@ -66,19 +66,19 @@
       "id": "engineering",
       "title": "SRE, DevOps & Craft",
       "emoji": "⚙️",
-      "blurb": "Reliability, developer experience, and the habits that keep systems humane.",
+      "blurb": "Measure the user-facing limit before buying capacity, and rehearse failure before changing trust services.",
       "stories": [
         {
-          "headline": "SageMaker can benchmark against a hard latency target",
-          "blurb": "SageMaker now flags which serving setups hit a numeric goal, such as getting 90% of requests under a latency limit. Set that limit before comparing prices so the cheapest setup still meets your users' needs.",
+          "headline": "SageMaker can pass or fail serving setups on a latency target",
+          "blurb": "AWS now lets SageMaker teams set a numeric target and see which tested serving setups meet it. Put the user-facing latency limit into the benchmark up front so the cheapest qualifying setup is easy to spot.",
           "source": "AWS",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-latency-target-benchmarks/"
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/"
         },
         {
-          "headline": "A career ladder that rewards work engineers eliminate",
-          "blurb": "Riviera Partners argues for leveling engineers by the decisions they can own and the recurring work they remove. That gives promotion panels a way to reward someone who automated a coordination burden instead of mistaking a lighter workload for less impact.",
-          "source": "Riviera Partners",
-          "url": "https://www.rivierapartners.com/insights/engineering-career-ladder/"
+          "headline": "Cloudflare traces routing churn to a certificate renewal",
+          "blurb": "Cloudflare and RIPE NCC traced routing churn to a November certificate renewal that caused some validators to lose routing authorization data. Network teams can use the write-up to rehearse validator failure and check whether independent implementations reduce shared failure risk.",
+          "source": "Cloudflare",
+          "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/"
         }
       ]
     },
@@ -86,19 +86,19 @@
       "id": "money",
       "title": "Money, Markets & Business",
       "emoji": "💸",
-      "blurb": "Capital, incentives, and the business model behind the technology.",
+      "blurb": "A startup exit structure gets antitrust scrutiny, and a rate hike offers a lesson in market expectations.",
       "stories": [
         {
-          "headline": "Crux raises $100M to go beyond energy tax credits",
-          "blurb": "Crux raised a Series C to expand an energy-financing platform that started in transferable tax credits and now helps arrange debt and equity. It is a startup playbook worth studying: use one messy transaction to earn a place in the bigger deal.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/"
+          "headline": "US regulators say reverse acquihires can require filings",
+          "blurb": "The FTC and DOJ said hiring a startup’s team and licensing its technology can still trigger merger reporting rules. Founders considering that route should budget for legal review and avoid assuming the deal can close faster than a conventional acquisition.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
         },
         {
-          "headline": "Databricks opens its Decisions API",
-          "blurb": "Databricks says its purpose-built routing and classification API is 28x faster and 10x cheaper than frontier LLMs for some tasks. The useful lesson is not the benchmark; it is knowing which calls never needed a general-purpose model.",
-          "source": "Databricks",
-          "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms"
+          "headline": "Japan raises rates to 1.5%, but the yen gives back its gains",
+          "blurb": "The yen strengthened briefly after the Bank of Japan delivered an expected rate increase, then gave back the move against the dollar. If you forecast costs across currencies, stress-test exchange rates separately instead of assuming a local hike will strengthen the currency.",
+          "source": "Reuters via Euronext",
+          "url": "https://live.euronext.com/en/financial-news/stocks-jump-more-1-yen-briefly-strengthens-after-boj-hike"
         }
       ]
     }
@@ -107,8 +107,8 @@
     "title": "How we built Intelligent UI in ChatGPT",
     "source": "OpenAI Engineering",
     "minutes": 12,
-    "hook": "Why was letting the model write HTML too slow, while prebuilt cards couldn't even compare two cities side by side? Follow the design that lets a slider work while the answer is still arriving, without snapping it back when more text lands.",
-    "url": "https://openai.com/index/how-we-built-intelligent-ui-in-chatgpt/"
+    "hook": "Raw HTML was slow to generate, and prebuilt cards could not put two weather forecasts side by side. Read how a streaming compiler and client runtime let you move a slider before the answer finishes without snapping it back.",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui/"
   },
   "learning": [
     {
@@ -117,10 +117,10 @@
       "emoji": "🧭",
       "lesson_id": "mba-01",
       "title": "Strategy is choosing what not to do",
-      "explainer": "A strategy is not a list of goals. It is an argument about where to play, how to win, and which attractive options you will deliberately decline so the remaining work can reinforce itself. If two teams can pursue opposite priorities and both claim to follow the strategy, you have a slogan, not a strategy. The test is whether the choice is visible in staffing, roadmap cuts, and what you refuse to sell.",
-      "takeaway": "A strategy only becomes real when it changes what you stop doing.",
-      "exercise": "Write one thing your team should stop doing to make the current strategy credible.",
-      "question": "What attractive opportunity are you saying no to, and why is that no coherent with the rest of your choices?"
+      "explainer": "Imagine a platform team whose goal is to cut the time it takes product teams to ship a change. It could build a self-service deployment path or keep accepting bespoke requests for every team. Both sound helpful, but every exception consumes time the team needs to make the standard path usable. A coherent strategy ties the choice to the problem: invest in the two deployment patterns most teams use, and support new exceptions only when a clear business need justifies their cost. Then check whether setup time falls and whether teams adopt the standard path. If adoption stalls because a common use case is missing, revisit the boundary. The trade-off makes capacity available now, and the measurements tell you when the choice needs to change.",
+      "takeaway": "A strategy becomes real when it frees capacity for a choice you can test.",
+      "exercise": "Name one request you would stop accepting and the work that would gain that time.",
+      "question": "What evidence would convince you to make an exception without reopening the whole backlog?"
     },
     {
       "track": "sre",
@@ -128,18 +128,18 @@
       "emoji": "⚙️",
       "lesson_id": "sre-01",
       "title": "SLOs and error budgets",
-      "explainer": "An SLI is a measured signal such as the share of successful requests under 300 ms. An SLO puts a target on it, for example 99.9% over 30 days. The gap to 100% is the error budget. The budget turns reliability into an explicit trade-off: while it is healthy, ship faster; when it is exhausted, spend the next cycle on reliability instead of arguing about whether the system is good enough.",
-      "takeaway": "An error budget converts reliability from an opinion into a scheduling decision.",
-      "exercise": "Write one SLI, one SLO, and what you would stop shipping when the budget is exhausted.",
-      "question": "Which user journey would you protect first if you could only measure one SLO this quarter?"
+      "explainer": "Start with a user action, such as loading an invoice. A service-level indicator measures the share of eligible invoice requests that return successfully within 400 milliseconds. A service-level objective sets the target: say 99.9% over a rolling 30 days. With one million eligible requests, the remaining 0.1% is an error budget of 1,000 bad requests, whether they fail outright or finish too slowly. If one release causes 500 bad requests, it spends half that budget even if the fleet looks healthy on average. Agree in advance what happens when the budget runs out: pause risky feature rollouts, keep shipping fixes that restore reliability, and review the largest causes of budget loss. Keep tracking how fast the budget is disappearing so a sudden failure gets attention before the whole window is spent.",
+      "takeaway": "An error budget turns user-visible reliability into a shared decision about what to ship next.",
+      "exercise": "Write one user-facing indicator, its target and window, and one rollout you would pause if the budget ran out.",
+      "question": "Which customer failure could your proposed indicator miss even while the budget looks healthy?"
     }
   ],
   "numbers": {
-    "value": "28×",
-    "label": "faster than a frontier model for purpose-built decisions",
-    "context": "Databricks says its Decisions API is 28x faster and 10x cheaper than frontier LLMs for routing and classification. Treat the number as a prompt to audit your own traffic: how many calls are genuinely open-ended reasoning, and how many are just structured decisions wearing a chat interface?",
-    "source": "Databricks",
-    "url": "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms"
+    "value": "29 ms",
+    "label": "to resume a snapshotted workflow at 25,000 events",
+    "context": "Vercel’s illustrative benchmark measured 29 milliseconds with snapshots versus 654 milliseconds with full replay at that point. Short runs could be slower with snapshots, so measure where your typical run crosses over before changing the default.",
+    "source": "Vercel",
+    "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run"
   },
-  "try_this": "Pick one user-facing API, write down how fast 90% of requests should finish, and compare that target with yesterday's dashboard."
+  "try_this": "Take 10 minutes to pick one user-facing endpoint, define a good request, and count how many requests fell short yesterday."
 }
