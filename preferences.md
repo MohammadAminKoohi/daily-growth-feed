@@ -8,3 +8,4 @@
 - Never sacrifice real URLs, factual accuracy, or the output schema for a preference.
 
 ## Reader feedback
+- 2026-12-19 (#1): More blockchain security and SRE incident write-ups; less funding news.
